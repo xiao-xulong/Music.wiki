@@ -1,0 +1,6 @@
+Welcome to the Music wiki!
+![](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mccD97o9YH9AMRu6L7OM.jOT9xXrQ.tk6Lg6zNAucul.MdgTHeyyE1oP98HpMNfgwQ4gVqfh61LZNC47DIAwZQUI!/b&bo=0gEsAwAAAAADJ*4!&rf=viewer_4)
+![](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mcWhh8krJRwN0AIXjfIOgxZafxGkkGFyh84ap2oB3rc2y4dCtVN3OmP*FnfwOJ8TK5YDfpaxJD.CCxHMWfQ9sVAk!/b&bo=ygHvAgAAAAADFxQ!&rf=viewer_4)
+![](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mccD97o9YH9AMRu6L7OM.jOS5wlv0iRZormsVuS8Bb*1kseKpfISujCktBifIrv1CpFGYx9fXdzqV*cCi2D.Hzbo!/b&bo=.QEbAwAAAAADF9I!&rf=viewer_4)
+![](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mccD97o9YH9AMRu6L7OM.jOQslLM64TKq.by6zPv85hGOI0okh0dJ4jvZt*.w0nw3osSHi2kIagsUd4014Nvyt2o!/b&bo=5wGPAQAAAAADF1o!&rf=viewer_4)
+![](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mcWhh8krJRwN0AIXjfIOgxZZlrEvEJcqdIOX*tj1qT.IDPNxxk4RMfg00XgXeNFHjKu8JAfQj5bI5L3ZlBeqxfS0!/b&bo=9wEFAwAAAAADF8I!&rf=viewer_4)
